@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PrimeCut</title>
+<style>
+body { margin:0; font-family: Arial, sans-serif; }
+header { background: url(berberr.jpg) no-repeat center/cover; height: 80vh; color:white; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+header h1 { font-size:50px; margin:0; }
+header p { font-size:20px; margin:10px 0; }
+.btn { margin-top:20px; background:orange; padding:12px 25px; color:white; text-decoration:none; border-radius:5px; }
+section { padding:50px 20px; text-align:center; }
+.services { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.card { width:250px; padding:20px; box-shadow:0 0 10px rgba(0,0,0,0.1); border-radius:10px; }
+footer { background:#111; color:white; text-align:center; padding:20px; }
+
+/* WhatsApp butonu */
+.whatsapp-btn {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:15px;
+  border-radius:50%;
+  font-size:20px;
+  text-decoration:none;
+  text-align:center;
+}
+form input, form button { padding:10px; margin-top:10px; width:200px; border-radius:5px; border:1px solid #ccc; }
+form button { background:orange; color:white; border:none; cursor:pointer; }
+form button:hover { background:#e69500; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>PrimeCut</h1>
+  <p>Tarzını Yenile, Farkını Göster</p>
+  <a class="btn" href="#">Randevu Al</a>
+</header>
+
+<section>
+  <h2>Hakkımızda</h2>
+  <p>Uzman kadromuzla modern ve kaliteli hizmet sunuyoruz.</p>
+</section>
+
+<section>
+  <h2>Hizmetler</h2>
+  <div class="services">
+    <div class="card">Saç Kesimi</div>
+    <div class="card">Sakal Tıraşı</div>
+    <div class="card">Cilt Bakımı</div>
+  </div>
+</section>
+
+<section>
+  <h2>İletişim</h2>
+  <p>📞 0553 258 75 051</p>
+  <p>📍 İstanbul</p>
+</section>
+
+<section>
+  <h2>Randevu Al</h2>
+  <form>
+    <input type="text" placeholder="Adınız" required><br>
+    <input type="date" required><br>
+    <input type="time" required><br>
+    <button type="submit">Gönder</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Tüm hakları saklıdır</p>
+</footer>
+
+<!-- WhatsApp Butonu -->
+<a class="whatsapp-btn" href="https://wa.me/905325875051?text=Merhaba,%20randevu%20almak%20istiyorum" target="_blank">
+💬
+</a>
+
+</body>
+</html>
